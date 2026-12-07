@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Erick 👋
 
-<!--
-**erickfaleiro/erickfaleiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software** na UniEVANGÉLICA (Anápolis, GO), com foco em **desenvolvimento backend**.
 
-Here are some ideas to get you started:
+## Sobre mim
+🎓 Cursando o 4º semestre, formação prevista para o fim de 2028
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Em busca de estágio em backend / engenharia de software (Brasil ou remoto)
+
+🌱 Estudando JavaScript e Node.js
+
+🌎 Inglês em evolução, com intercâmbio de idiomas em Toronto em 2026
+
+## Projetos
+🌍 **World Country Game**: jogo no navegador para adivinhar países pela silhueta (em breve aqui)
+
+## Contato
+💼 [LinkedIn](https://www.linkedin.com/in/erick-de-pina-silva-faleiro-0732a1406)
